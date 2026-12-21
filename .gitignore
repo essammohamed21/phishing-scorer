@@ -1,0 +1,13 @@
+# Python environment (each member creates their own)
+venv/
+.venv/
+
+# Python / Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor / OS files
+.vscode/
+Thumbs.db
+desktop.ini

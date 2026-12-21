@@ -1,0 +1,30 @@
+# Explainable Phishing Website Scorer
+
+Machine learning project that estimates how likely a website is to be phishing
+from 30 pre-computed webpage characteristics, explains the risky features with
+SHAP, and serves the model in a Streamlit app.
+
+## Dataset
+- **Name:** Phishing Websites (UCI Machine Learning Repository, id 327)
+- **Citation:** Mohammad, R. & McCluskey, L. (2012). Phishing Websites [Dataset].
+  UCI Machine Learning Repository. https://doi.org/10.24432/C51W2X
+- **License:** CC BY 4.0
+- **Size:** 11,055 websites × 30 features + 1 target (`result`: -1 phishing, 1 legitimate)
+
+## Setup
+
+```powershell
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+
+## Project structure
+- `data/raw/` – original dataset (never edited)
+- `data/processed/` – cleaned data
+- `notebooks/` – one notebook per phase (01–07)
+- `models/` – saved model
+- `app/` – Streamlit app
+- `reports/` – figures for the report
+- `docs/` – team guide and plan 
