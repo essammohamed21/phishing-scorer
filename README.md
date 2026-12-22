@@ -4,6 +4,11 @@ Machine learning project that estimates how likely a website is to be phishing
 from 30 pre-computed webpage characteristics, explains the risky features with
 SHAP, and serves the model in a Streamlit app.
 
+## Live app
+**Try it online:** https://phishing-scorer-ecu.streamlit.app
+
+Deployed on Streamlit Community Cloud from `app/app.py` (Python 3.13, dependencies in `app/requirements.txt`).
+
 ## Dataset
 - **Name:** Phishing Websites (UCI Machine Learning Repository, id 327)
 - **Citation:** Mohammad, R. & McCluskey, L. (2012). Phishing Websites [Dataset].
@@ -30,7 +35,7 @@ pip install -r requirements.txt
 - `reports/` – figures for the report
 - `docs/` – team guide and plan
 
-## Run the app
+## Run the app locally
 From the project folder, with the virtual environment active:
 ```powershell
 venv\Scripts\activate
