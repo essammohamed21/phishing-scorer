@@ -22,8 +22,9 @@ pip install -r requirements.txt
 
 ## Project structure
 - `data/raw/` – original dataset (never edited)
-- `data/processed/` – cleaned data
+- `data/processed/` – cleaned data, plus the fixed train/test split (`train.csv`, `test.csv`)
 - `notebooks/` – one notebook per phase (01–07)
+- `src/` – shared Python code (feature lists, preprocessing) used by notebooks and the app
 - `models/` – saved model
 - `app/` – Streamlit app
 - `reports/` – figures for the report
