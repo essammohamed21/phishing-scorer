@@ -26,6 +26,19 @@ pip install -r requirements.txt
 - `notebooks/` – one notebook per phase (01–07)
 - `src/` – shared Python code (feature lists, preprocessing) used by notebooks and the app
 - `models/` – saved model
-- `app/` – Streamlit app
+- `app/` – Streamlit app (`app.py`) and three example websites (`examples.json`)
 - `reports/` – figures for the report
-- `docs/` – team guide and plan 
+- `docs/` – team guide and plan
+
+## Run the app
+From the project folder, with the virtual environment active:
+```powershell
+venv\Scripts\activate
+streamlit run app/app.py
+```
+Your browser opens at `http://localhost:8501`. Pick an example (or fill the 30 fields across the 4 tabs) and press **Check website**. The app shows:
+- the verdict (phishing if the risk score is 40 or more — threshold chosen in Phase 6),
+- a phishing risk score from 0 to 100,
+- the top reasons behind the score (SHAP), with ⚠ on counter-intuitive reasons.
+
+The app never opens or visits any website; it only uses the values selected in the form. Stop it with **Ctrl+C** in the terminal.
