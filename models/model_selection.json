@@ -1,0 +1,97 @@
+{
+  "chosen_model": "XGBoost (default settings)",
+  "selection_rule": "keep versions within one spread of the best CV F1; pick highest recall, then smallest train-CV gap",
+  "chosen_params": {
+    "n_estimators": 100,
+    "max_depth": 6,
+    "learning_rate": 0.3,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "min_child_weight": 1.0
+  },
+  "tuned_alternative_params": {
+    "colsample_bytree": 0.7244,
+    "learning_rate": 0.0302,
+    "max_depth": 5,
+    "min_child_weight": 3,
+    "n_estimators": 574,
+    "subsample": 0.8684
+  },
+  "fair_cv_scores": {
+    "Logistic Regression (default)": {
+      "CV F1": 0.9375,
+      "F1 \u00b1": 0.006,
+      "recall": 0.9313,
+      "precision": 0.9438,
+      "ROC-AUC": 0.9856
+    },
+    "Logistic Regression (tuned)": {
+      "CV F1": 0.9399,
+      "F1 \u00b1": 0.0051,
+      "recall": 0.9321,
+      "precision": 0.9479,
+      "ROC-AUC": 0.985
+    },
+    "Random Forest (default)": {
+      "CV F1": 0.9456,
+      "F1 \u00b1": 0.0039,
+      "recall": 0.9391,
+      "precision": 0.9522,
+      "ROC-AUC": 0.9883
+    },
+    "Random Forest (tuned)": {
+      "CV F1": 0.9487,
+      "F1 \u00b1": 0.0085,
+      "recall": 0.9433,
+      "precision": 0.9544,
+      "ROC-AUC": 0.9906
+    },
+    "XGBoost (default)": {
+      "CV F1": 0.9502,
+      "F1 \u00b1": 0.0066,
+      "recall": 0.9491,
+      "precision": 0.9515,
+      "ROC-AUC": 0.9921
+    },
+    "XGBoost (tuned)": {
+      "CV F1": 0.9504,
+      "F1 \u00b1": 0.0071,
+      "recall": 0.9487,
+      "precision": 0.9523,
+      "ROC-AUC": 0.992
+    }
+  },
+  "features": [
+    "having_ip_address",
+    "url_length",
+    "shortining_service",
+    "having_at_symbol",
+    "double_slash_redirecting",
+    "prefix_suffix",
+    "having_sub_domain",
+    "sslfinal_state",
+    "domain_registration_length",
+    "favicon",
+    "port",
+    "https_token",
+    "request_url",
+    "url_of_anchor",
+    "links_in_tags",
+    "sfh",
+    "submitting_to_email",
+    "abnormal_url",
+    "redirect",
+    "on_mouseover",
+    "rightclick",
+    "popupwindow",
+    "iframe",
+    "age_of_domain",
+    "dnsrecord",
+    "web_traffic",
+    "page_rank",
+    "google_index",
+    "links_pointing_to_page",
+    "statistical_report"
+  ],
+  "trained_on": "data/processed/train.csv"
+}

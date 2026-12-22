@@ -49,3 +49,4 @@ tzdata==2026.6
 ucimlrepo==0.0.7
 wcwidth==0.9.6
 wrapt==2.6.0.dev1
+xgboost==3.5.0
