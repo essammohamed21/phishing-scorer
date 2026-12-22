@@ -1,0 +1,31 @@
+{
+  "model": "XGBoost (default settings)",
+  "decision_threshold": 0.4,
+  "threshold_rule": "highest training-CV F1 with recall >= 0.95, thresholds 0.30-0.50",
+  "calibration": "none added (sigmoid/isotonic gave no meaningful gain on training CV)",
+  "output_label": "phishing risk score (0-100)",
+  "test_metrics": {
+    "accuracy": 0.9547,
+    "precision": 0.9524,
+    "recall": 0.9603,
+    "F1": 0.9563,
+    "ROC-AUC": 0.993,
+    "PR-AUC": 0.9937
+  },
+  "test_metrics_default_0.5": {
+    "accuracy": 0.9513,
+    "precision": 0.9581,
+    "recall": 0.947,
+    "F1": 0.9525,
+    "ROC-AUC": 0.993,
+    "PR-AUC": 0.9937
+  },
+  "confusion_matrix": {
+    "tn": 537,
+    "fp": 29,
+    "fn": 24,
+    "tp": 580
+  },
+  "brier_test": 0.0339,
+  "errors_from_conflicting_patterns": "15 of 53"
+}
